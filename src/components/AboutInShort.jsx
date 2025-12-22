@@ -31,8 +31,10 @@ const AboutInShort = () => {
           opacity: 1,
           stagger: 0.2,
           duration:1,
+          scale:1,
           ease: "power2.out",
           filter:"blur(0)",
+          transform:"translateY(0px) translateZ(0)",
           scrollTrigger: {
               trigger: containerRef.current,
               start: "top 70%",
@@ -81,7 +83,9 @@ const AboutInShort = () => {
     </div>
 
     {/* Main content card */}
-    <TiltContainer className="z-20 flex justify-center w-" tiltIntensity={30}>
+    <TiltContainer className="z-20 flex justify-center rotate-x-20" tiltIntensity={30}
+    intitialTilt={{x:0 ,y:20}}
+    >
       <article 
         className="relative max-w-5xl w-full backdrop-blur-[10px] backdrop-saturate-150 bg-white/10 border border-white/20 rounded-3xl shadow-xl text-white px-6 py-10 sm:px-10 sm:py-14 text-base sm:text-lg md:text-xl leading-relaxed"
         itemScope
@@ -103,7 +107,7 @@ const AboutInShort = () => {
             .map((char, index) => (
               <span
                 key={index}
-                className="inline-block blur-[5px] ml-1"
+                className="inline-block   ml-1 -translate-y-14   -translate-z-6 scale-[300%]"
                 ref={(el) => {
                   if (el) textRef.current[index] = el;
                 }}
