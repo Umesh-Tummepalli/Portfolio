@@ -71,7 +71,7 @@ The portfolio is deployed using [Vercel](https://vercel.com/).
 
 Feel free to reach out:
 
-* **Email:** [umeshtummepallioff3@gmail.com](mailto:your.umeshtummepallioff3@gmial.com)
+* **Email:** [umeshtummepallioff3@gmail.com](mailto:umeshtummepallioff3@gmail.com)
 * **LinkedIn:** [https://www.linkedin.com/in/umesh-tummepalli-924362333/](https://www.linkedin.com/in/umesh-tummepalli-924362333/)
 * **GitHub:** [https://github.com/Umesh-Tummepalli](https://github.com/Umesh-Tummepalli)
 
